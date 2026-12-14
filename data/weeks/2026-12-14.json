@@ -1,0 +1,21 @@
+{
+  "week": "2026-12-14",
+  "from": "2026-12-12",
+  "to": "2026-12-14",
+  "generatedAt": "2026-12-14T11:54:06.113Z",
+  "scanned": 35,
+  "sources": {
+    "youtube": {
+      "ok": true,
+      "mode": "links",
+      "reason": null,
+      "scanned": 22
+    },
+    "tiktok": {
+      "ok": true,
+      "mode": "links",
+      "scanned": 13
+    }
+  },
+  "tricks": []
+}
